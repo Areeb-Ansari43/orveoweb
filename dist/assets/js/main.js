@@ -67,7 +67,7 @@
 
   /* Reveal once */
   if (!isStatic() && 'IntersectionObserver' in window) {
-    const els = $$('.head, .mini-plan, .value, .faq details, .table-wrap, .trust__in, .cta__in > *, .case, .why__card, .process__steps li');
+    const els = $$('.head, .mini-plan, .value, .faq details, .table-wrap, .trust__in, .cta__in > *, .case, .why__card, .process__steps li, .more__card, .feat, .ind, .svc-plan, .svc-hero__list li');
     els.forEach(el => {
       el.setAttribute('data-reveal', '');
       const sib = [...el.parentElement.children].filter(c => c.hasAttribute('data-reveal'));
